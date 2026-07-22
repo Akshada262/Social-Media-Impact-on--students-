@@ -1,4 +1,4 @@
-# Social-Media-Impact-on--students
+# Social-Media-Impact-on--students-PowerBI-Project 
 Impact of Social Media on Students (Power BI Dashboard)
 📌 Project Overview
 
